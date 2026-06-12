@@ -14,7 +14,7 @@ h1{
 
 h2{
     font-size: 20px;
-    color: #FB7185;
+    color: #34D399;
     margin-bottom: 9px;
 }
 
@@ -22,7 +22,7 @@ input{
     margin-bottom: 27px;
     font-size: 58px;
     width: 114px;
-    background-color: #BE123C;
+    background-color: #065F46;
     border: 1px solid #F3F4F6;
     border-radius: 5px;
     text-align: center;
@@ -62,7 +62,7 @@ button:focus{
 #header-container{
     height: 236px;
     width: 550px;
-    background-color: #BE123C;
+    background-color: #065F46;
 }
 
 #input-container{
