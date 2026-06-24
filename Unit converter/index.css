@@ -33,6 +33,11 @@ input:focus{
     outline: none;
 }
 
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button{
+    appearance: none;
+}
+
 button{
     height: 42px;
     width: 117px;
